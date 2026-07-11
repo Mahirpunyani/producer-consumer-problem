@@ -6,20 +6,27 @@ This project demonstrates the classic Producer-Consumer Problem using Java multi
 The project uses Java's built-in synchronization features, including synchronized methods, wait(), notify(), and notifyAll(), to coordinate communication between producer and consumer threads.
 
 Features
-✅ Producer thread generates data/items.
-✅ Consumer thread consumes data from the shared buffer.
-✅ Thread synchronization using Java monitors.
-✅ Inter-thread communication with wait() and notify().
-✅ Prevents buffer overflow and underflow.
-✅ Demonstrates concepts of concurrent programming.
+✅ Producer thread generates data/items.,
+✅ Consumer thread consumes data from the shared buffer.,
+✅ Thread synchronization using Java monitors.,
+✅ Inter-thread communication with wait() and notify().,
+✅ Prevents buffer overflow and underflow.,
+✅ Demonstrates concepts of concurrent programming.,
+
+
 Technologies Used
-Java
-Multithreading
-Object-Oriented Programming (OOP)
-Synchronization
+Java,
+Multithreading,
+Object-Oriented Programming (OOP),
+Synchronization,
 Wait/Notify Mechanism
+
+
 Learning Outcomes
 Understand Java multithreading.
+
 Learn thread synchronization techniques.
+
 Prevent race conditions in concurrent applications.
+
 Explore inter-thread communication using wait() and notify().
